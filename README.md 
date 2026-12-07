@@ -1,0 +1,43 @@
+# personal Expense & budget tracker 
+A Python-based command-line application for tracking personal expenses and managing monthly spending.
+ ## Features
+
+-Add new expenses
+-View all expenses
+-Calculate total spending
+-Categorize expenses
+-Store expense records using JSON
+-Retain expense data between program runs
+
+## Technologies
+
+- Python 
+- JSON
+- Lists Dictionaries
+- Functions
+- Loops
+- Conditional statements
+- file handling
+
+## How to run
+
+Clone or download this repository.
+Open the project folder in VS Code.
+Open the terminal.
+Run the following command:
+
+Learning Outcomes
+
+-Understanding Python fundamentals
+-Working with lists and dictionaries
+-Reading and writing JSON files
+-Building a practical Python application
+-Using Git and GitHub for version control
+
+Future Improvements
+
+-Delete and update expenses
+-Add expense dates
+-Monthly expense reports
+-Budget limits and alerts
+-Database integration
